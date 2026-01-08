@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { translateTextStream } from "@/app/actions/ollamaActions";
+import { translateTextStream } from "@/app/actions/llmActions";
 
 export async function POST(req: NextRequest) {
   const { text, targetLanguage } = await req.json();
